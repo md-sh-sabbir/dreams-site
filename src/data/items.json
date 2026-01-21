@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones Pro",
+    "description": "Premium noise-canceling wireless headphones with 30-hour battery life and superior sound quality.",
+    "price": 299.99,
+    "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?q=80&w=1165&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Electronics",
+    "rating": 4.8,
+    "stock": 45
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch Ultra",
+    "description": "Advanced fitness tracking smartwatch with heart rate monitor, GPS, and water resistance up to 50m.",
+    "price": 399.99,
+    "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Electronics",
+    "rating": 4.6,
+    "stock": 32
+  },
+  {
+    "id": 3,
+    "name": "Laptop Stand Aluminum",
+    "description": "Ergonomic aluminum laptop stand with adjustable height and angle for better posture and comfort.",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1629317480872-45e07211ffd4?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Accessories",
+    "rating": 4.7,
+    "stock": 120
+  },
+  {
+    "id": 4,
+    "name": "Mechanical Keyboard RGB",
+    "description": "Gaming mechanical keyboard with customizable RGB lighting and blue switches for tactile feedback.",
+    "price": 129.99,
+    "image": "https://plus.unsplash.com/premium_photo-1679177183572-a4056053b8a2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Electronics",
+    "rating": 4.9,
+    "stock": 67
+  },
+  {
+    "id": 5,
+    "name": "Portable Power Bank 20000mAh",
+    "description": "High-capacity portable charger with fast charging support for multiple devices simultaneously.",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1736516434209-51ece1006788?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Accessories",
+    "rating": 4.5,
+    "stock": 88
+  },
+  {
+    "id": 6,
+    "name": "Wireless Mouse Ergonomic",
+    "description": "Comfortable ergonomic wireless mouse with precision tracking and long battery life.",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?q=80&w=1028&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Accessories",
+    "rating": 4.4,
+    "stock": 95
+  },
+  {
+    "id": 7,
+    "name": "USB-C Hub 7-in-1",
+    "description": "Multi-port USB-C hub with HDMI, USB 3.0, SD card reader, and power delivery support.",
+    "price": 44.99,
+    "image": "https://plus.unsplash.com/premium_photo-1761043248662-42f371ad31b4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Accessories",
+    "rating": 4.6,
+    "stock": 73
+  },
+  {
+    "id": 8,
+    "name": "Webcam HD 1080p",
+    "description": "Professional HD webcam with auto-focus, built-in microphone, and wide-angle lens for video calls.",
+    "price": 69.99,
+    "image": "https://images.unsplash.com/photo-1623949556303-b0d17d198863?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Electronics",
+    "rating": 4.7,
+    "stock": 54
+  },
+  {
+    "id": 9,
+    "name": "Bluetooth Speaker Waterproof",
+    "description": "Portable waterproof Bluetooth speaker with 360-degree sound and 12-hour battery life.",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?q=80&w=1631&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Electronics",
+    "rating": 4.8,
+    "stock": 61
+  },
+  {
+    "id": 10,
+    "name": "Phone Case Leather Premium",
+    "description": "Genuine leather phone case with card slots and magnetic closure for iPhone and Samsung models.",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1589895224585-94d71f7873fc?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Accessories",
+    "rating": 4.3,
+    "stock": 145
+  },
+  {
+    "id": 11,
+    "name": "Monitor 27 inch 4K",
+    "description": "Ultra HD 4K monitor with IPS panel, HDR support, and USB-C connectivity for professionals.",
+    "price": 449.99,
+    "image": "https://images.unsplash.com/photo-1552831388-6a0b3575b32a?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Electronics",
+    "rating": 4.9,
+    "stock": 28
+  },
+  {
+    "id": 12,
+    "name": "Desk Lamp LED Smart",
+    "description": "Smart LED desk lamp with adjustable brightness, color temperature, and USB charging port.",
+    "price": 54.99,
+    "image": "https://images.unsplash.com/photo-1551380701-5dd33d5b5d06?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Home",
+    "rating": 4.5,
+    "stock": 82
+  },
+  {
+    "id": 13,
+    "name": "Gaming Chair Ergonomic",
+    "description": "Professional gaming chair with lumbar support, adjustable armrests, and premium leather material.",
+    "price": 299.99,
+    "image": "https://images.unsplash.com/photo-1670946839270-cc4febd43b09?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Furniture",
+    "rating": 4.7,
+    "stock": 19
+  },
+  {
+    "id": 14,
+    "name": "Cable Organizer Set",
+    "description": "Complete cable management solution with clips, sleeves, and ties for a clutter-free workspace.",
+    "price": 19.99,
+    "image": "https://images.unsplash.com/photo-1760348213270-7cd00b8c3405?q=80&w=1629&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Accessories",
+    "rating": 4.4,
+    "stock": 156
+  },
+  {
+    "id": 15,
+    "name": "External SSD 1TB",
+    "description": "Ultra-fast portable SSD with 1TB storage, USB 3.2 Gen 2 interface, and shock resistance.",
+    "price": 119.99,
+    "image": "https://images.unsplash.com/photo-1577538926210-fc6cc624fde2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Electronics",
+    "rating": 4.8,
+    "stock": 42
+  },
+  {
+    "id": 16,
+    "name": "Screen Protector Tempered Glass",
+    "description": "9H hardness tempered glass screen protector with oleophobic coating and bubble-free installation.",
+    "price": 12.99,
+    "image": "https://images.unsplash.com/photo-1714058948949-4414c2007759?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Accessories",
+    "rating": 4.2,
+    "stock": 203
+  }
+]

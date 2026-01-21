@@ -7,7 +7,9 @@ import Link from 'next/link';
 export default function Banner() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  const navItems = ['HOME', 'SERVICES', 'PORTFOLIO', 'ABOUT', 'TEAM', 'CONTACT'];
+  const navItems = ['HOME', 'ITEMS']
+
+  // const navItems = ['HOME', 'ITEMS', 'PORTFOLIO', 'ABOUT', 'TEAM', 'CONTACT'];
 
   return (
     <div className="relative min-h-screen w-full overflow-hidden">
@@ -31,7 +33,7 @@ export default function Banner() {
               {navItems.map((item, index) => (
                 <Link
                   key={index}
-                  href={`#${item.toLowerCase()}`}
+                  href={`${item.toLowerCase()}`}
                   className="text-white text-sm font-medium tracking-wide hover:text-orange-300 transition-all duration-200 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-orange-300 after:transition-all after:duration-300 hover:after:w-full"
                 >
                   {item}

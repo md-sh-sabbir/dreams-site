@@ -1,5 +1,6 @@
 import AboutUs from "@/components/AboutUs";
 import Banner from "@/components/Banner";
+import ContactUs from "@/components/ContactUs";
 import Expertise from "@/components/Expertise";
 import Gallery from "@/components/Gallery";
 import Portfolio from "@/components/Portfolio";
@@ -77,6 +78,7 @@ export default function Home() {
       <Gallery></Gallery>
       <AboutUs></AboutUs>
       <Team></Team>
+      <ContactUs></ContactUs>
     </div>
     
   );
